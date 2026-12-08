@@ -1,8 +1,8 @@
 class CaptiveCli < Formula
   desc "CLI développeur de la plateforme Captive"
   homepage "https://github.com/captive-studio/captive-platform"
-  url "https://rubygems.org/gems/captive-cli-1.12.0.gem"
-  sha256 "137a53bbf672ecb90a874c75cb0ba6ea3aa376347d679eea1d07f837680ddcfd"
+  url "https://rubygems.org/gems/captive-cli-1.13.0.gem"
+  sha256 "0e31fbec06dd01a7f54ce146e61d0f109292d2a14bb30acf6fc5e5167ca47f39"
   license "MIT"
 
   depends_on "kubernetes-cli"
