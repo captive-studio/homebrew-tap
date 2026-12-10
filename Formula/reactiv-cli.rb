@@ -2,8 +2,8 @@ class ReactivCli < Formula
   desc "CLI développeur de la plateforme Reactiv"
   homepage "https://github.com/captive-studio/captive-platform"
   # url et sha256 réécrits par le workflow release-reactiv-cli.yml de captive-platform à chaque tag.
-  url "https://rubygems.org/gems/reactiv-cli-1.16.0.gem"
-  sha256 "c5a5068636f0c64ae36c6d9885e624f468ab7e6251e9aa593842c94bd48b1100"
+  url "https://rubygems.org/gems/reactiv-cli-1.16.1.gem"
+  sha256 "8cb60598ffe519f587cb0af7e4f314142bbba516a6d02721968a89ad8e7d8c3a"
   license "MIT"
 
   depends_on "kubernetes-cli"
